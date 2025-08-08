@@ -1,0 +1,25 @@
+.article-detail {
+  background-color: #f0f0f0;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+.article-detail h2 {
+  margin-bottom: 10px;
+}
+
+.article-detail button {
+  margin-top: 15px;
+  cursor: pointer;
+  background-color: #61dafb;
+  border: none;
+  padding: 7px 15px;
+  border-radius: 4px;
+  font-weight: bold;
+  color: #000;
+}
+
+.article-detail button:hover {
+  background-color: #21a1f1;
+  color: white;
+}

@@ -1,0 +1,53 @@
+.new-article-form {
+  background-color: #f9f9f9;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+.new-article-form form > div {
+  margin-bottom: 15px;
+}
+
+.new-article-form label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.new-article-form input,
+.new-article-form textarea {
+  width: 100%;
+  padding: 7px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.new-article-form textarea {
+  min-height: 100px;
+}
+
+.new-article-form button {
+  cursor: pointer;
+  background-color: #61dafb;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-weight: bold;
+  color: #000;
+}
+
+.new-article-form button:hover {
+  background-color: #21a1f1;
+  color: white;
+}
+
+.error-msg {
+  color: red;
+  margin-top: 10px;
+}
+
+.success-msg {
+  color: green;
+  margin-top: 10px;
+}
